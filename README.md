@@ -1,8 +1,10 @@
 # Solitaire
 
-> **Source is private.** This repository documents Solitaire: what it does, how it is built, its design docs and its file structure ([STRUCTURE.md](STRUCTURE.md)). The code itself is not published. Live at [solitaire.lukehanna.com](https://solitaire.lukehanna.com) · Write-up at [lukehanna.com](https://lukehanna.com/work/solitaire).
+> **Source is private.** This repository documents Solitaire: what it does, how it is built, and its file structure ([STRUCTURE.md](STRUCTURE.md)). The code itself is not published. Live at [solitaire.lukehanna.com](https://solitaire.lukehanna.com) · Write-up at [lukehanna.com](https://lukehanna.com/work/solitaire).
 
-Ad-free Klondike where every deal is guaranteed winnable. Live at [solitaire.lukehanna.com](https://solitaire.lukehanna.com).
+Ad-free Klondike where every deal is proven winnable before it is dealt. Vegas scoring, which limits passes through the stock, is the one exception, and the settings say so.
+
+![A game of Solitaire on the Studio table](.github/screenshot.webp)
 
 Installable PWA, fully playable offline, built for both desktop and one-handed phone play.
 
